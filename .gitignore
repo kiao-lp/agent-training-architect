@@ -3,6 +3,9 @@ node_modules/
 dist/
 *.log
 # Kiao APM skill projection paths
+/.agents/skills/beautiful-prose/LICENSE
+/.agents/skills/beautiful-prose/SKILL.md
+/.agents/skills/beautiful-prose/apm.yml
 /.agents/skills/hybridflow/.gitignore
 /.agents/skills/hybridflow/SKILL.md
 /.agents/skills/hybridflow/apm.yml
@@ -53,6 +56,9 @@ dist/
 /.agents/skills/template-lang/apm.yml
 /.agents/skills/template-lang/kiao.lock.json
 /.agents/skills/training-design-guidance/SKILL.md
+/.claude/skills/beautiful-prose/LICENSE
+/.claude/skills/beautiful-prose/SKILL.md
+/.claude/skills/beautiful-prose/apm.yml
 /.claude/skills/hybridflow/.gitignore
 /.claude/skills/hybridflow/SKILL.md
 /.claude/skills/hybridflow/apm.yml
