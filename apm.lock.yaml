@@ -64,11 +64,11 @@ dependencies:
 - repo_url: kiao-lp/mcp-hybridflow
   name: mcp-hybridflow
   host: github.com
-  resolved_commit: 577dfb5cb9b3986d24dc17de3e8f3ca799a0efed
-  resolved_ref: v2.0.0
-  version: 2.0.0
+  resolved_commit: a059d438f01a9ef03952c7b47e37729386aeed68
+  resolved_ref: v2.1.0
+  version: 2.1.0
   package_type: apm_package
-  content_hash: sha256:eb3ac6b9dee427221a199e832062bdd4f674bc910e9097fe066aa67d05e8d263
+  content_hash: sha256:02c2395fedb809b735c46cc4be77824cfa86e209a9cf3616ab29932fba948ccb
 - repo_url: kiao-lp/mcp-units
   name: mcp-units
   host: github.com
@@ -81,9 +81,9 @@ dependencies:
   alias: hybridflow
   name: hybridflow
   host: github.com
-  resolved_commit: 984818ace1141d78aa355112ff4396c20e1ed671
-  resolved_ref: v1.0.7
-  version: 1.0.7
+  resolved_commit: dc97c0f0aac775962afbd3adf653ddc46116ed4a
+  resolved_ref: v1.1.0
+  version: 1.1.0
   package_type: hybrid
   deployed_files:
   - .agents/skills/hybridflow
@@ -122,38 +122,38 @@ dependencies:
   - .claude/skills/hybridflow/references/structured-data.md
   deployed_file_hashes:
     .agents/skills/hybridflow/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
-    .agents/skills/hybridflow/SKILL.md: sha256:edacfc5ee8d266acaedf6667d89cb7c97e560fd88bf782ce7eb79d02ec5b3371
-    .agents/skills/hybridflow/apm.yml: sha256:90af023e38a92fb2da074279b0a705b324b9b490380458327383adc33e0c7788
+    .agents/skills/hybridflow/SKILL.md: sha256:3a61e65bcfc90827118a385a0749fbf075491a2b18d321a62aaeb3191640b80d
+    .agents/skills/hybridflow/apm.yml: sha256:819cf35b51eb0275ac2d059cc6652adf60e12e25fbf622b7cdedc4694b88e5e9
     .agents/skills/hybridflow/kiao.lock.json: sha256:3544ceb6d9770ba4a72e429a8a73eec3313c482365c4b8c35784f3709e4a0571
     .agents/skills/hybridflow/references/api-curl.md: sha256:1ed0f7a3c49c10268533b63eb4c191f2197cd6283f0243371f9c4c92e303b781
     .agents/skills/hybridflow/references/cards.md: sha256:ab2e9e87abaff65596bca5914ebc22b0f1702835acf46f128f3ccf32956a04ca
-    .agents/skills/hybridflow/references/chains.md: sha256:363941edf4189907b3de21aa89365c3dd836e1cd55fdcd5b6a65cf0d9a8c805e
+    .agents/skills/hybridflow/references/chains.md: sha256:9f4f29ed9b3d9f8dd2d3a1e990245f87d209553d5b66e069877767e9995e0722
     .agents/skills/hybridflow/references/execution/agents.md: sha256:3a24ea424e0766e3e520f8ac5e8e5de82114d085d88dc549111aac15ef75ba44
     .agents/skills/hybridflow/references/execution/runners.md: sha256:2b27270ee8d25f4882f1a52dee91ed0ca87073ad0c2adcba0fb5f6849f116f94
     .agents/skills/hybridflow/references/operations.md: sha256:1501f37496b4c16d4b5834134b92ac6702f35a775534785285fe5ffe97eb01a1
     .agents/skills/hybridflow/references/operations/lifecycle.md: sha256:0bebc313115fa67421dc18f5c2ae649639048f695d2d12956623c4032c64c5b7
     .agents/skills/hybridflow/references/operations/observation.md: sha256:18b1a53f0c375c4736dfc82da20009fd1dd925a9f0655b5945da78ef5fb2fe72
-    .agents/skills/hybridflow/references/reuse/copying.md: sha256:3a8c273096a91753f8c39d7749fac4fce7e5ca560f2bdf1464b2262588ebcf6c
+    .agents/skills/hybridflow/references/reuse/copying.md: sha256:dc4ca4653ea6c6ab984ddb83ddf9a50770c7a570b038da93cb4bb4759319c0d4
     .agents/skills/hybridflow/references/reuse/templates.md: sha256:288bf446922ab008904742442502dbc9ea450b366dfb308d0812cac7589305f2
-    .agents/skills/hybridflow/references/reuse/workflows.md: sha256:7c658044d875ece3a3c3c1654a4aef1c637f4e96da244446e2b2bd6a99250984
-    .agents/skills/hybridflow/references/structured-data.md: sha256:5efe9359d2011ebdf1a977bac60dc64bee83cbc68578aef7f9b1ed852c587b2f
+    .agents/skills/hybridflow/references/reuse/workflows.md: sha256:4ff50fe941717040e2f3bb0291ba87dc6cfd4133a01b7a3e844286355ac7878c
+    .agents/skills/hybridflow/references/structured-data.md: sha256:9af5040625b8512bcd118c16555f30f47f5c869802f97b4d52c133a249d74505
     .claude/skills/hybridflow/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
-    .claude/skills/hybridflow/SKILL.md: sha256:edacfc5ee8d266acaedf6667d89cb7c97e560fd88bf782ce7eb79d02ec5b3371
-    .claude/skills/hybridflow/apm.yml: sha256:90af023e38a92fb2da074279b0a705b324b9b490380458327383adc33e0c7788
+    .claude/skills/hybridflow/SKILL.md: sha256:3a61e65bcfc90827118a385a0749fbf075491a2b18d321a62aaeb3191640b80d
+    .claude/skills/hybridflow/apm.yml: sha256:819cf35b51eb0275ac2d059cc6652adf60e12e25fbf622b7cdedc4694b88e5e9
     .claude/skills/hybridflow/kiao.lock.json: sha256:3544ceb6d9770ba4a72e429a8a73eec3313c482365c4b8c35784f3709e4a0571
     .claude/skills/hybridflow/references/api-curl.md: sha256:1ed0f7a3c49c10268533b63eb4c191f2197cd6283f0243371f9c4c92e303b781
     .claude/skills/hybridflow/references/cards.md: sha256:ab2e9e87abaff65596bca5914ebc22b0f1702835acf46f128f3ccf32956a04ca
-    .claude/skills/hybridflow/references/chains.md: sha256:363941edf4189907b3de21aa89365c3dd836e1cd55fdcd5b6a65cf0d9a8c805e
+    .claude/skills/hybridflow/references/chains.md: sha256:9f4f29ed9b3d9f8dd2d3a1e990245f87d209553d5b66e069877767e9995e0722
     .claude/skills/hybridflow/references/execution/agents.md: sha256:3a24ea424e0766e3e520f8ac5e8e5de82114d085d88dc549111aac15ef75ba44
     .claude/skills/hybridflow/references/execution/runners.md: sha256:2b27270ee8d25f4882f1a52dee91ed0ca87073ad0c2adcba0fb5f6849f116f94
     .claude/skills/hybridflow/references/operations.md: sha256:1501f37496b4c16d4b5834134b92ac6702f35a775534785285fe5ffe97eb01a1
     .claude/skills/hybridflow/references/operations/lifecycle.md: sha256:0bebc313115fa67421dc18f5c2ae649639048f695d2d12956623c4032c64c5b7
     .claude/skills/hybridflow/references/operations/observation.md: sha256:18b1a53f0c375c4736dfc82da20009fd1dd925a9f0655b5945da78ef5fb2fe72
-    .claude/skills/hybridflow/references/reuse/copying.md: sha256:3a8c273096a91753f8c39d7749fac4fce7e5ca560f2bdf1464b2262588ebcf6c
+    .claude/skills/hybridflow/references/reuse/copying.md: sha256:dc4ca4653ea6c6ab984ddb83ddf9a50770c7a570b038da93cb4bb4759319c0d4
     .claude/skills/hybridflow/references/reuse/templates.md: sha256:288bf446922ab008904742442502dbc9ea450b366dfb308d0812cac7589305f2
-    .claude/skills/hybridflow/references/reuse/workflows.md: sha256:7c658044d875ece3a3c3c1654a4aef1c637f4e96da244446e2b2bd6a99250984
-    .claude/skills/hybridflow/references/structured-data.md: sha256:5efe9359d2011ebdf1a977bac60dc64bee83cbc68578aef7f9b1ed852c587b2f
-  content_hash: sha256:6e2d91cae2daabf1a8b3f84efd3ab62f2a1c3d1bab77c1a2d134dc320b8887e6
+    .claude/skills/hybridflow/references/reuse/workflows.md: sha256:4ff50fe941717040e2f3bb0291ba87dc6cfd4133a01b7a3e844286355ac7878c
+    .claude/skills/hybridflow/references/structured-data.md: sha256:9af5040625b8512bcd118c16555f30f47f5c869802f97b4d52c133a249d74505
+  content_hash: sha256:81226bceeeb800be14eece484451f50daf1c444541641a5c4d2a65b6d1f59af5
 - repo_url: kiao-lp/skill-kiao-adr
   alias: kiao-adr
   name: kiao-adr
@@ -435,7 +435,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:edacfc5ee8d266acaedf6667d89cb7c97e560fd88bf782ce7eb79d02ec5b3371
+  content_hash: sha256:3a61e65bcfc90827118a385a0749fbf075491a2b18d321a62aaeb3191640b80d
 - kind: project-relative
   target: claude
   value: .claude/skills/hybridflow/apm.yml
@@ -444,7 +444,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:90af023e38a92fb2da074279b0a705b324b9b490380458327383adc33e0c7788
+  content_hash: sha256:819cf35b51eb0275ac2d059cc6652adf60e12e25fbf622b7cdedc4694b88e5e9
 - kind: project-relative
   target: claude
   value: .claude/skills/hybridflow/kiao.lock.json
@@ -480,7 +480,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:363941edf4189907b3de21aa89365c3dd836e1cd55fdcd5b6a65cf0d9a8c805e
+  content_hash: sha256:9f4f29ed9b3d9f8dd2d3a1e990245f87d209553d5b66e069877767e9995e0722
 - kind: project-relative
   target: claude
   value: .claude/skills/hybridflow/references/execution/agents.md
@@ -534,7 +534,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:3a8c273096a91753f8c39d7749fac4fce7e5ca560f2bdf1464b2262588ebcf6c
+  content_hash: sha256:dc4ca4653ea6c6ab984ddb83ddf9a50770c7a570b038da93cb4bb4759319c0d4
 - kind: project-relative
   target: claude
   value: .claude/skills/hybridflow/references/reuse/templates.md
@@ -552,7 +552,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:7c658044d875ece3a3c3c1654a4aef1c637f4e96da244446e2b2bd6a99250984
+  content_hash: sha256:4ff50fe941717040e2f3bb0291ba87dc6cfd4133a01b7a3e844286355ac7878c
 - kind: project-relative
   target: claude
   value: .claude/skills/hybridflow/references/structured-data.md
@@ -561,7 +561,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:5efe9359d2011ebdf1a977bac60dc64bee83cbc68578aef7f9b1ed852c587b2f
+  content_hash: sha256:9af5040625b8512bcd118c16555f30f47f5c869802f97b4d52c133a249d74505
 - kind: project-relative
   target: claude
   value: .claude/skills/kiao-adr
@@ -975,7 +975,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:edacfc5ee8d266acaedf6667d89cb7c97e560fd88bf782ce7eb79d02ec5b3371
+  content_hash: sha256:3a61e65bcfc90827118a385a0749fbf075491a2b18d321a62aaeb3191640b80d
 - kind: project-relative
   target: codex
   value: .agents/skills/hybridflow/apm.yml
@@ -984,7 +984,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:90af023e38a92fb2da074279b0a705b324b9b490380458327383adc33e0c7788
+  content_hash: sha256:819cf35b51eb0275ac2d059cc6652adf60e12e25fbf622b7cdedc4694b88e5e9
 - kind: project-relative
   target: codex
   value: .agents/skills/hybridflow/kiao.lock.json
@@ -1020,7 +1020,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:363941edf4189907b3de21aa89365c3dd836e1cd55fdcd5b6a65cf0d9a8c805e
+  content_hash: sha256:9f4f29ed9b3d9f8dd2d3a1e990245f87d209553d5b66e069877767e9995e0722
 - kind: project-relative
   target: codex
   value: .agents/skills/hybridflow/references/execution/agents.md
@@ -1074,7 +1074,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:3a8c273096a91753f8c39d7749fac4fce7e5ca560f2bdf1464b2262588ebcf6c
+  content_hash: sha256:dc4ca4653ea6c6ab984ddb83ddf9a50770c7a570b038da93cb4bb4759319c0d4
 - kind: project-relative
   target: codex
   value: .agents/skills/hybridflow/references/reuse/templates.md
@@ -1092,7 +1092,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:7c658044d875ece3a3c3c1654a4aef1c637f4e96da244446e2b2bd6a99250984
+  content_hash: sha256:4ff50fe941717040e2f3bb0291ba87dc6cfd4133a01b7a3e844286355ac7878c
 - kind: project-relative
   target: codex
   value: .agents/skills/hybridflow/references/structured-data.md
@@ -1101,7 +1101,7 @@ deployments:
   owners:
   - kiao-lp/skill-hybridflow
   active_owner: kiao-lp/skill-hybridflow
-  content_hash: sha256:5efe9359d2011ebdf1a977bac60dc64bee83cbc68578aef7f9b1ed852c587b2f
+  content_hash: sha256:9af5040625b8512bcd118c16555f30f47f5c869802f97b4d52c133a249d74505
 - kind: project-relative
   target: codex
   value: .agents/skills/kiao-adr
