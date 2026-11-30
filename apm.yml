@@ -5,7 +5,7 @@ dependencies:
         - git: git@github.com:kiao-lp/mcp-files.git
           ref: v1.0.1
         - git: https://github.com/kiao-lp/mcp-hybridflow.git
-          ref: e84f3749a6af828c08dfc17e0ee45fbe78011d29
+          ref: v2.3.0
         - path: ./.apm/resources/mcp-markitdown
         - path: ./.apm/resources/mcp-papers
         - path: ./.apm/resources/mcp-playwright
@@ -16,7 +16,7 @@ dependencies:
           ref: v1.0.0
         - alias: hybridflow
           git: https://github.com/kiao-lp/skill-hybridflow.git
-          ref: e7f8ff8a7a3c92e9f70ec8960f3c720c39a962d7
+          ref: v1.3.0
         - alias: kiao-adr
           git: https://github.com/kiao-lp/skill-kiao-adr.git
           ref: v1.0.1
@@ -47,4 +47,4 @@ name: agent-training-architect
 targets:
     - codex
     - claude
-version: 1.3.0
+version: 1.4.0

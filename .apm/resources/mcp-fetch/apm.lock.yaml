@@ -10,7 +10,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:5e23c30431f07b63a22965f9dc976bf0ea781e07512d1f9b7e4b0c8f2f400aa8
+  content_hash: sha256:d0830569f7d3f30a86f9a616bc00808b3b690f569627cad06cda87a63b440024
 - kind: uri
   target: mcp
   value: fetch
@@ -19,7 +19,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:d173300129f5c892dfe41e1a5117c0a7d3bd685f234493c9496c13b7052b9251
+  content_hash: sha256:54d822ff01a81533eb3ab24de35f19b67ce15a02d5dac645ef9cae99cafe2431
 mcp_servers:
 - fetch
 mcp_configs:
@@ -28,7 +28,7 @@ mcp_configs:
     transport: stdio
     args:
     - --from
-    - mcp-server-fetch==2026.11.18
+    - mcp-server-fetch==2026.11.27
     - mcp-server-fetch
     registry: false
     command: uvx

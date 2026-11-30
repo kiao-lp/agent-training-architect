@@ -5,7 +5,7 @@
       "command": "uvx",
       "args": [
         "--from",
-        "mcp-server-fetch==2026.11.18",
+        "mcp-server-fetch==2026.11.27",
         "mcp-server-fetch"
       ]
     }

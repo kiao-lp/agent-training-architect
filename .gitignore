@@ -15,6 +15,7 @@ dist/
 /.agents/skills/hybridflow/references/chains.md
 /.agents/skills/hybridflow/references/execution/agents.md
 /.agents/skills/hybridflow/references/execution/runners.md
+/.agents/skills/hybridflow/references/execution/runs.md
 /.agents/skills/hybridflow/references/operations.md
 /.agents/skills/hybridflow/references/operations/lifecycle.md
 /.agents/skills/hybridflow/references/operations/observation.md
@@ -68,6 +69,7 @@ dist/
 /.claude/skills/hybridflow/references/chains.md
 /.claude/skills/hybridflow/references/execution/agents.md
 /.claude/skills/hybridflow/references/execution/runners.md
+/.claude/skills/hybridflow/references/execution/runs.md
 /.claude/skills/hybridflow/references/operations.md
 /.claude/skills/hybridflow/references/operations/lifecycle.md
 /.claude/skills/hybridflow/references/operations/observation.md
