@@ -18,11 +18,6 @@
         "mcp-server-fetch"
       ]
     },
-    "kiao-files": {
-      "type": "stdio",
-      "command": "kiao-mcp-files",
-      "args": []
-    },
     "markitdown": {
       "type": "stdio",
       "command": "uvx",
@@ -57,14 +52,19 @@
         "chromium"
       ]
     },
-    "kiao-units": {
+    "kiao-files": {
       "type": "stdio",
-      "command": "kiao-mcp-units",
+      "command": "kiao-mcp-files",
       "args": []
     },
     "kiao-hybridflow": {
       "type": "stdio",
       "command": "kiao-mcp-hybridflow",
+      "args": []
+    },
+    "kiao-units": {
+      "type": "stdio",
+      "command": "kiao-mcp-units",
       "args": []
     }
   }
