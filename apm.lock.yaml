@@ -1,8 +1,5 @@
 lockfile_version: '4'
 apm_version: 0.39.1
-manifest_targets:
-- claude
-- codex
 dependencies:
 - repo_url: _local/mcp-duckduckgo
   name: mcp-duckduckgo
@@ -61,10 +58,12 @@ dependencies:
   deployed_files:
   - .agents/skills/training-design-guidance
   - .agents/skills/training-design-guidance/SKILL.md
+  - .claude/rules/training-design.md
   - .claude/skills/training-design-guidance
   - .claude/skills/training-design-guidance/SKILL.md
   deployed_file_hashes:
     .agents/skills/training-design-guidance/SKILL.md: sha256:52e7c9406546771f1a8e9752a1e9faec7d93b66d2b8c01fe0c4aa0069d454d64
+    .claude/rules/training-design.md: sha256:ae009acf3472fcf1bd0aecd6b82233a47b2d8e5ae37b407b7025cd376c731cc2
     .claude/skills/training-design-guidance/SKILL.md: sha256:52e7c9406546771f1a8e9752a1e9faec7d93b66d2b8c01fe0c4aa0069d454d64
   source: local
   local_path: ./.apm/resources/training-design-guidance
@@ -496,6 +495,15 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:57f808ac673643452f6d94aa3c35e35a657fcd1c510129af84db5e22b488cc3a
+- kind: project-relative
+  target: claude
+  value: .claude/rules/training-design.md
+  runtime: null
+  scope: project
+  owners:
+  - ./.apm/resources/training-design-guidance
+  active_owner: ./.apm/resources/training-design-guidance
+  content_hash: sha256:ae009acf3472fcf1bd0aecd6b82233a47b2d8e5ae37b407b7025cd376c731cc2
 - kind: project-relative
   target: claude
   value: .claude/skills/beautiful-prose
