@@ -61,12 +61,10 @@ dependencies:
   deployed_files:
   - .agents/skills/training-design-guidance
   - .agents/skills/training-design-guidance/SKILL.md
-  - .claude/rules/training-design.md
   - .claude/skills/training-design-guidance
   - .claude/skills/training-design-guidance/SKILL.md
   deployed_file_hashes:
     .agents/skills/training-design-guidance/SKILL.md: sha256:52e7c9406546771f1a8e9752a1e9faec7d93b66d2b8c01fe0c4aa0069d454d64
-    .claude/rules/training-design.md: sha256:ae009acf3472fcf1bd0aecd6b82233a47b2d8e5ae37b407b7025cd376c731cc2
     .claude/skills/training-design-guidance/SKILL.md: sha256:52e7c9406546771f1a8e9752a1e9faec7d93b66d2b8c01fe0c4aa0069d454d64
   source: local
   local_path: ./.apm/resources/training-design-guidance
@@ -108,27 +106,31 @@ dependencies:
   alias: beautiful-prose
   name: beautiful-prose
   host: github.com
-  resolved_commit: 751e013a918b9797122d2b685c6d3d32ed4866a8
-  resolved_ref: v2.0.0
-  version: 2.0.0
+  resolved_commit: 61578f1803011a05a8bf5c4763b855c4e30bbaec
+  resolved_ref: v3.0.0
+  version: 3.0.0
   package_type: hybrid
   deployed_files:
   - .agents/skills/beautiful-prose
   - .agents/skills/beautiful-prose/LICENSE
+  - .agents/skills/beautiful-prose/README.md
   - .agents/skills/beautiful-prose/SKILL.md
   - .agents/skills/beautiful-prose/apm.yml
   - .claude/skills/beautiful-prose
   - .claude/skills/beautiful-prose/LICENSE
+  - .claude/skills/beautiful-prose/README.md
   - .claude/skills/beautiful-prose/SKILL.md
   - .claude/skills/beautiful-prose/apm.yml
   deployed_file_hashes:
     .agents/skills/beautiful-prose/LICENSE: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
-    .agents/skills/beautiful-prose/SKILL.md: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
-    .agents/skills/beautiful-prose/apm.yml: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
+    .agents/skills/beautiful-prose/README.md: sha256:fb30853a2a9ef1002bb27c9e20dd2b3e8076e4f515e44ed439b9e29c4de108fd
+    .agents/skills/beautiful-prose/SKILL.md: sha256:499126c947f7a206f89f925eb1a723907bcad1d4b2f2b5d56a42b0835f14682e
+    .agents/skills/beautiful-prose/apm.yml: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
     .claude/skills/beautiful-prose/LICENSE: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
-    .claude/skills/beautiful-prose/SKILL.md: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
-    .claude/skills/beautiful-prose/apm.yml: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
-  content_hash: sha256:9faa1062654767d2f93358ec1be94b2acaf1869d6044d90fb88aa32f039c87c1
+    .claude/skills/beautiful-prose/README.md: sha256:fb30853a2a9ef1002bb27c9e20dd2b3e8076e4f515e44ed439b9e29c4de108fd
+    .claude/skills/beautiful-prose/SKILL.md: sha256:499126c947f7a206f89f925eb1a723907bcad1d4b2f2b5d56a42b0835f14682e
+    .claude/skills/beautiful-prose/apm.yml: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
+  content_hash: sha256:37c2365d836ddb0a071ed112f4da69fccb58d46401c0deb95884677c3f696879
   package_targets:
   - claude
   - codex
@@ -496,15 +498,6 @@ deployments:
   content_hash: sha256:57f808ac673643452f6d94aa3c35e35a657fcd1c510129af84db5e22b488cc3a
 - kind: project-relative
   target: claude
-  value: .claude/rules/training-design.md
-  runtime: null
-  scope: project
-  owners:
-  - ./.apm/resources/training-design-guidance
-  active_owner: ./.apm/resources/training-design-guidance
-  content_hash: sha256:ae009acf3472fcf1bd0aecd6b82233a47b2d8e5ae37b407b7025cd376c731cc2
-- kind: project-relative
-  target: claude
   value: .claude/skills/beautiful-prose
   runtime: null
   scope: project
@@ -523,13 +516,22 @@ deployments:
   content_hash: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
 - kind: project-relative
   target: claude
+  value: .claude/skills/beautiful-prose/README.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:fb30853a2a9ef1002bb27c9e20dd2b3e8076e4f515e44ed439b9e29c4de108fd
+- kind: project-relative
+  target: claude
   value: .claude/skills/beautiful-prose/SKILL.md
   runtime: null
   scope: project
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
+  content_hash: sha256:499126c947f7a206f89f925eb1a723907bcad1d4b2f2b5d56a42b0835f14682e
 - kind: project-relative
   target: claude
   value: .claude/skills/beautiful-prose/apm.yml
@@ -538,7 +540,7 @@ deployments:
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
+  content_hash: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
 - kind: project-relative
   target: claude
   value: .claude/skills/hybridflow
@@ -1126,13 +1128,22 @@ deployments:
   content_hash: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
 - kind: project-relative
   target: codex
+  value: .agents/skills/beautiful-prose/README.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:fb30853a2a9ef1002bb27c9e20dd2b3e8076e4f515e44ed439b9e29c4de108fd
+- kind: project-relative
+  target: codex
   value: .agents/skills/beautiful-prose/SKILL.md
   runtime: null
   scope: project
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
+  content_hash: sha256:499126c947f7a206f89f925eb1a723907bcad1d4b2f2b5d56a42b0835f14682e
 - kind: project-relative
   target: codex
   value: .agents/skills/beautiful-prose/apm.yml
@@ -1141,7 +1152,7 @@ deployments:
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
+  content_hash: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
 - kind: project-relative
   target: codex
   value: .agents/skills/hybridflow
