@@ -494,7 +494,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:7d4a9b76cd411e409c35564325ebbd44a3699da98da56bf6a6438962afb3d418
+  content_hash: sha256:c273d5a2ef6d44cab38233054600d14b121d3f5d0284eb8b3953e2f4d9a6ef40
 - kind: project-relative
   target: claude
   value: .claude/rules/training-design.md
@@ -1736,7 +1736,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:50f9129aa3bbcb3f1e49fd4d3ada1fb164ccad6b91c456897c1538956cf89d12
+  content_hash: sha256:5058156e6a260e213fed90f5948d1f33d0a18601140d6e65fc1bfed40fb171d2
 - kind: uri
   target: mcp
   value: duckduckgo
@@ -1990,5 +1990,5 @@ local_deployed_files:
 - .claude/agents/agent-training-architect.md
 - .codex/agents/agent-training-architect.toml
 local_deployed_file_hashes:
-  .claude/agents/agent-training-architect.md: sha256:7d4a9b76cd411e409c35564325ebbd44a3699da98da56bf6a6438962afb3d418
-  .codex/agents/agent-training-architect.toml: sha256:50f9129aa3bbcb3f1e49fd4d3ada1fb164ccad6b91c456897c1538956cf89d12
+  .claude/agents/agent-training-architect.md: sha256:c273d5a2ef6d44cab38233054600d14b121d3f5d0284eb8b3953e2f4d9a6ef40
+  .codex/agents/agent-training-architect.toml: sha256:5058156e6a260e213fed90f5948d1f33d0a18601140d6e65fc1bfed40fb171d2
