@@ -1,5 +1,8 @@
 lockfile_version: '4'
 apm_version: 0.39.1
+manifest_targets:
+- claude
+- codex
 dependencies:
 - repo_url: _local/mcp-duckduckgo
   name: mcp-duckduckgo
@@ -58,12 +61,10 @@ dependencies:
   deployed_files:
   - .agents/skills/training-design-guidance
   - .agents/skills/training-design-guidance/SKILL.md
-  - .claude/rules/training-design.md
   - .claude/skills/training-design-guidance
   - .claude/skills/training-design-guidance/SKILL.md
   deployed_file_hashes:
     .agents/skills/training-design-guidance/SKILL.md: sha256:52e7c9406546771f1a8e9752a1e9faec7d93b66d2b8c01fe0c4aa0069d454d64
-    .claude/rules/training-design.md: sha256:ae009acf3472fcf1bd0aecd6b82233a47b2d8e5ae37b407b7025cd376c731cc2
     .claude/skills/training-design-guidance/SKILL.md: sha256:52e7c9406546771f1a8e9752a1e9faec7d93b66d2b8c01fe0c4aa0069d454d64
   source: local
   local_path: ./.apm/resources/training-design-guidance
@@ -130,6 +131,46 @@ dependencies:
     .claude/skills/beautiful-prose/SKILL.md: sha256:499126c947f7a206f89f925eb1a723907bcad1d4b2f2b5d56a42b0835f14682e
     .claude/skills/beautiful-prose/apm.yml: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
   content_hash: sha256:37c2365d836ddb0a071ed112f4da69fccb58d46401c0deb95884677c3f696879
+  package_targets:
+  - claude
+  - codex
+- repo_url: kiao-lp/skill-code-adjacent-architecture
+  alias: code-adjacent-architecture
+  name: code-adjacent-architecture
+  host: github.com
+  resolved_commit: 2e3a234bd7b20a8c151c81ccf628efef31f1da6e
+  resolved_ref: v2.0.0
+  version: 2.0.0
+  package_type: hybrid
+  deployed_files:
+  - .agents/skills/code-adjacent-architecture
+  - .agents/skills/code-adjacent-architecture/.gitignore
+  - .agents/skills/code-adjacent-architecture/SKILL.md
+  - .agents/skills/code-adjacent-architecture/apm.yml
+  - .agents/skills/code-adjacent-architecture/references/extensions.md
+  - .agents/skills/code-adjacent-architecture/references/madr.md
+  - .agents/skills/code-adjacent-architecture/references/registers.md
+  - .claude/skills/code-adjacent-architecture
+  - .claude/skills/code-adjacent-architecture/.gitignore
+  - .claude/skills/code-adjacent-architecture/SKILL.md
+  - .claude/skills/code-adjacent-architecture/apm.yml
+  - .claude/skills/code-adjacent-architecture/references/extensions.md
+  - .claude/skills/code-adjacent-architecture/references/madr.md
+  - .claude/skills/code-adjacent-architecture/references/registers.md
+  deployed_file_hashes:
+    .agents/skills/code-adjacent-architecture/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+    .agents/skills/code-adjacent-architecture/SKILL.md: sha256:2950e66ce09094105d79f89e7df78fc97741089966a5af368cd28f67712fb54b
+    .agents/skills/code-adjacent-architecture/apm.yml: sha256:72370e6ed19413a2fc1a62f23016ab627fff7797302df6019edf071c94536c10
+    .agents/skills/code-adjacent-architecture/references/extensions.md: sha256:caef2b3341a6218f5fbef48c6b0bc5ee12a70392ec09239b8eefbd4dc78e2406
+    .agents/skills/code-adjacent-architecture/references/madr.md: sha256:1c3e82f3e2abc3012f91437d572c91ad3258004c3213c7cdd509e137f59775f8
+    .agents/skills/code-adjacent-architecture/references/registers.md: sha256:e6be4d7a37318ce0b7561b0b851daefcf074612fb246205d7b87ec628f0abc98
+    .claude/skills/code-adjacent-architecture/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+    .claude/skills/code-adjacent-architecture/SKILL.md: sha256:2950e66ce09094105d79f89e7df78fc97741089966a5af368cd28f67712fb54b
+    .claude/skills/code-adjacent-architecture/apm.yml: sha256:72370e6ed19413a2fc1a62f23016ab627fff7797302df6019edf071c94536c10
+    .claude/skills/code-adjacent-architecture/references/extensions.md: sha256:caef2b3341a6218f5fbef48c6b0bc5ee12a70392ec09239b8eefbd4dc78e2406
+    .claude/skills/code-adjacent-architecture/references/madr.md: sha256:1c3e82f3e2abc3012f91437d572c91ad3258004c3213c7cdd509e137f59775f8
+    .claude/skills/code-adjacent-architecture/references/registers.md: sha256:e6be4d7a37318ce0b7561b0b851daefcf074612fb246205d7b87ec628f0abc98
+  content_hash: sha256:6a31f7bb0bb10ecb848f7e518728c5b9ee1e3372d296a987504dce4ecb658a54
   package_targets:
   - claude
   - codex
@@ -225,42 +266,6 @@ dependencies:
   package_targets:
   - claude
   - codex
-- repo_url: kiao-lp/skill-kiao-adr
-  alias: kiao-adr
-  name: kiao-adr
-  host: github.com
-  resolved_commit: 750a859b447095d5604d0b5fc53147a1a00ca469
-  resolved_ref: v1.0.1
-  version: 1.0.1
-  package_type: hybrid
-  deployed_files:
-  - .agents/skills/kiao-adr
-  - .agents/skills/kiao-adr/.gitignore
-  - .agents/skills/kiao-adr/SKILL.md
-  - .agents/skills/kiao-adr/apm.yml
-  - .agents/skills/kiao-adr/references/extensions.md
-  - .agents/skills/kiao-adr/references/madr.md
-  - .claude/skills/kiao-adr
-  - .claude/skills/kiao-adr/.gitignore
-  - .claude/skills/kiao-adr/SKILL.md
-  - .claude/skills/kiao-adr/apm.yml
-  - .claude/skills/kiao-adr/references/extensions.md
-  - .claude/skills/kiao-adr/references/madr.md
-  deployed_file_hashes:
-    .agents/skills/kiao-adr/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
-    .agents/skills/kiao-adr/SKILL.md: sha256:83e1ea5f7b7a0cfa4d68ef60ba319305fc6a7fe6f0c0816d5208e5ebbd6fa7b6
-    .agents/skills/kiao-adr/apm.yml: sha256:f1db10cf9e9557eadc91f61c65f2fdcae66e11f96eafcab5ef96efa76a17f97f
-    .agents/skills/kiao-adr/references/extensions.md: sha256:380849813b10490573364b01872e26562b308ead4cfd16e48ace810249d27553
-    .agents/skills/kiao-adr/references/madr.md: sha256:1c3e82f3e2abc3012f91437d572c91ad3258004c3213c7cdd509e137f59775f8
-    .claude/skills/kiao-adr/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
-    .claude/skills/kiao-adr/SKILL.md: sha256:83e1ea5f7b7a0cfa4d68ef60ba319305fc6a7fe6f0c0816d5208e5ebbd6fa7b6
-    .claude/skills/kiao-adr/apm.yml: sha256:f1db10cf9e9557eadc91f61c65f2fdcae66e11f96eafcab5ef96efa76a17f97f
-    .claude/skills/kiao-adr/references/extensions.md: sha256:380849813b10490573364b01872e26562b308ead4cfd16e48ace810249d27553
-    .claude/skills/kiao-adr/references/madr.md: sha256:1c3e82f3e2abc3012f91437d572c91ad3258004c3213c7cdd509e137f59775f8
-  content_hash: sha256:8099a1633796eb2c2db95c738b00dc5802fc58fea9101549a92a89bb91f2156d
-  package_targets:
-  - claude
-  - codex
 - repo_url: kiao-lp/skill-learning-module
   alias: learning-module
   name: learning-module
@@ -321,9 +326,9 @@ dependencies:
   alias: markdown-metadata
   name: markdown-metadata
   host: github.com
-  resolved_commit: ad22d19d2060b1d0a0f818fee02dacc3e447e234
-  resolved_ref: v1.0.1
-  version: 1.0.1
+  resolved_commit: a415a7ad03755496447c3ad4300a913ddfdb1639
+  resolved_ref: v1.0.2
+  version: 1.0.2
   package_type: hybrid
   deployed_files:
   - .agents/skills/markdown-metadata
@@ -336,12 +341,12 @@ dependencies:
   - .claude/skills/markdown-metadata/apm.yml
   deployed_file_hashes:
     .agents/skills/markdown-metadata/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
-    .agents/skills/markdown-metadata/SKILL.md: sha256:a759f4f0b178b3e3faca2d347d9a61d70104a3f9a02bba191ddc9947904f49ba
-    .agents/skills/markdown-metadata/apm.yml: sha256:24fcd8699a46a3891bc85af9b60036f5e87f304b71af27e683a8ade3a8182ac6
+    .agents/skills/markdown-metadata/SKILL.md: sha256:747d57be46ba85d21391d64e844ce1bf15ab945efb9354c8963b57505e1a0dbd
+    .agents/skills/markdown-metadata/apm.yml: sha256:db817f1a2655a169b80a6dba2710c13a578a23f5469fda3279d04ba55d9bbe66
     .claude/skills/markdown-metadata/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
-    .claude/skills/markdown-metadata/SKILL.md: sha256:a759f4f0b178b3e3faca2d347d9a61d70104a3f9a02bba191ddc9947904f49ba
-    .claude/skills/markdown-metadata/apm.yml: sha256:24fcd8699a46a3891bc85af9b60036f5e87f304b71af27e683a8ade3a8182ac6
-  content_hash: sha256:8a02a1889a1f94547a41949d8dc4b742d5dc16e8f7f1ee653224152f4dd53d27
+    .claude/skills/markdown-metadata/SKILL.md: sha256:747d57be46ba85d21391d64e844ce1bf15ab945efb9354c8963b57505e1a0dbd
+    .claude/skills/markdown-metadata/apm.yml: sha256:db817f1a2655a169b80a6dba2710c13a578a23f5469fda3279d04ba55d9bbe66
+  content_hash: sha256:745c9a4a17b14b1a300c5899d6188fd259b0552adc9817578f8bead2a40ccbec
   package_targets:
   - claude
   - codex
@@ -497,15 +502,6 @@ deployments:
   content_hash: sha256:c273d5a2ef6d44cab38233054600d14b121d3f5d0284eb8b3953e2f4d9a6ef40
 - kind: project-relative
   target: claude
-  value: .claude/rules/training-design.md
-  runtime: null
-  scope: project
-  owners:
-  - ./.apm/resources/training-design-guidance
-  active_owner: ./.apm/resources/training-design-guidance
-  content_hash: sha256:ae009acf3472fcf1bd0aecd6b82233a47b2d8e5ae37b407b7025cd376c731cc2
-- kind: project-relative
-  target: claude
   value: .claude/skills/beautiful-prose
   runtime: null
   scope: project
@@ -549,6 +545,69 @@ deployments:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
   content_hash: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
+- kind: project-relative
+  target: claude
+  value: .claude/skills/code-adjacent-architecture
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/code-adjacent-architecture/.gitignore
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+- kind: project-relative
+  target: claude
+  value: .claude/skills/code-adjacent-architecture/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:2950e66ce09094105d79f89e7df78fc97741089966a5af368cd28f67712fb54b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/code-adjacent-architecture/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:72370e6ed19413a2fc1a62f23016ab627fff7797302df6019edf071c94536c10
+- kind: project-relative
+  target: claude
+  value: .claude/skills/code-adjacent-architecture/references/extensions.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:caef2b3341a6218f5fbef48c6b0bc5ee12a70392ec09239b8eefbd4dc78e2406
+- kind: project-relative
+  target: claude
+  value: .claude/skills/code-adjacent-architecture/references/madr.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:1c3e82f3e2abc3012f91437d572c91ad3258004c3213c7cdd509e137f59775f8
+- kind: project-relative
+  target: claude
+  value: .claude/skills/code-adjacent-architecture/references/registers.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:e6be4d7a37318ce0b7561b0b851daefcf074612fb246205d7b87ec628f0abc98
 - kind: project-relative
   target: claude
   value: .claude/skills/hybridflow
@@ -731,60 +790,6 @@ deployments:
   content_hash: sha256:ba92af1f45382e50f6918cec1ad58c3b0e1e9bc3aad7b67c58a3d6bb2ff4f227
 - kind: project-relative
   target: claude
-  value: .claude/skills/kiao-adr
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kiao-adr/.gitignore
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kiao-adr/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: sha256:83e1ea5f7b7a0cfa4d68ef60ba319305fc6a7fe6f0c0816d5208e5ebbd6fa7b6
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kiao-adr/apm.yml
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: sha256:f1db10cf9e9557eadc91f61c65f2fdcae66e11f96eafcab5ef96efa76a17f97f
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kiao-adr/references/extensions.md
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: sha256:380849813b10490573364b01872e26562b308ead4cfd16e48ace810249d27553
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kiao-adr/references/madr.md
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: sha256:1c3e82f3e2abc3012f91437d572c91ad3258004c3213c7cdd509e137f59775f8
-- kind: project-relative
-  target: claude
   value: .claude/skills/learning-module
   runtime: null
   scope: project
@@ -881,7 +886,7 @@ deployments:
   owners:
   - kiao-lp/skill-markdown-metadata
   active_owner: kiao-lp/skill-markdown-metadata
-  content_hash: sha256:a759f4f0b178b3e3faca2d347d9a61d70104a3f9a02bba191ddc9947904f49ba
+  content_hash: sha256:747d57be46ba85d21391d64e844ce1bf15ab945efb9354c8963b57505e1a0dbd
 - kind: project-relative
   target: claude
   value: .claude/skills/markdown-metadata/apm.yml
@@ -890,7 +895,7 @@ deployments:
   owners:
   - kiao-lp/skill-markdown-metadata
   active_owner: kiao-lp/skill-markdown-metadata
-  content_hash: sha256:24fcd8699a46a3891bc85af9b60036f5e87f304b71af27e683a8ade3a8182ac6
+  content_hash: sha256:db817f1a2655a169b80a6dba2710c13a578a23f5469fda3279d04ba55d9bbe66
 - kind: project-relative
   target: claude
   value: .claude/skills/markdown-passage-link
@@ -1163,6 +1168,69 @@ deployments:
   content_hash: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
 - kind: project-relative
   target: codex
+  value: .agents/skills/code-adjacent-architecture
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/code-adjacent-architecture/.gitignore
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+- kind: project-relative
+  target: codex
+  value: .agents/skills/code-adjacent-architecture/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:2950e66ce09094105d79f89e7df78fc97741089966a5af368cd28f67712fb54b
+- kind: project-relative
+  target: codex
+  value: .agents/skills/code-adjacent-architecture/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:72370e6ed19413a2fc1a62f23016ab627fff7797302df6019edf071c94536c10
+- kind: project-relative
+  target: codex
+  value: .agents/skills/code-adjacent-architecture/references/extensions.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:caef2b3341a6218f5fbef48c6b0bc5ee12a70392ec09239b8eefbd4dc78e2406
+- kind: project-relative
+  target: codex
+  value: .agents/skills/code-adjacent-architecture/references/madr.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:1c3e82f3e2abc3012f91437d572c91ad3258004c3213c7cdd509e137f59775f8
+- kind: project-relative
+  target: codex
+  value: .agents/skills/code-adjacent-architecture/references/registers.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-code-adjacent-architecture
+  active_owner: kiao-lp/skill-code-adjacent-architecture
+  content_hash: sha256:e6be4d7a37318ce0b7561b0b851daefcf074612fb246205d7b87ec628f0abc98
+- kind: project-relative
+  target: codex
   value: .agents/skills/hybridflow
   runtime: null
   scope: project
@@ -1343,60 +1411,6 @@ deployments:
   content_hash: sha256:ba92af1f45382e50f6918cec1ad58c3b0e1e9bc3aad7b67c58a3d6bb2ff4f227
 - kind: project-relative
   target: codex
-  value: .agents/skills/kiao-adr
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: null
-- kind: project-relative
-  target: codex
-  value: .agents/skills/kiao-adr/.gitignore
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
-- kind: project-relative
-  target: codex
-  value: .agents/skills/kiao-adr/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: sha256:83e1ea5f7b7a0cfa4d68ef60ba319305fc6a7fe6f0c0816d5208e5ebbd6fa7b6
-- kind: project-relative
-  target: codex
-  value: .agents/skills/kiao-adr/apm.yml
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: sha256:f1db10cf9e9557eadc91f61c65f2fdcae66e11f96eafcab5ef96efa76a17f97f
-- kind: project-relative
-  target: codex
-  value: .agents/skills/kiao-adr/references/extensions.md
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: sha256:380849813b10490573364b01872e26562b308ead4cfd16e48ace810249d27553
-- kind: project-relative
-  target: codex
-  value: .agents/skills/kiao-adr/references/madr.md
-  runtime: null
-  scope: project
-  owners:
-  - kiao-lp/skill-kiao-adr
-  active_owner: kiao-lp/skill-kiao-adr
-  content_hash: sha256:1c3e82f3e2abc3012f91437d572c91ad3258004c3213c7cdd509e137f59775f8
-- kind: project-relative
-  target: codex
   value: .agents/skills/learning-module
   runtime: null
   scope: project
@@ -1493,7 +1507,7 @@ deployments:
   owners:
   - kiao-lp/skill-markdown-metadata
   active_owner: kiao-lp/skill-markdown-metadata
-  content_hash: sha256:a759f4f0b178b3e3faca2d347d9a61d70104a3f9a02bba191ddc9947904f49ba
+  content_hash: sha256:747d57be46ba85d21391d64e844ce1bf15ab945efb9354c8963b57505e1a0dbd
 - kind: project-relative
   target: codex
   value: .agents/skills/markdown-metadata/apm.yml
@@ -1502,7 +1516,7 @@ deployments:
   owners:
   - kiao-lp/skill-markdown-metadata
   active_owner: kiao-lp/skill-markdown-metadata
-  content_hash: sha256:24fcd8699a46a3891bc85af9b60036f5e87f304b71af27e683a8ade3a8182ac6
+  content_hash: sha256:db817f1a2655a169b80a6dba2710c13a578a23f5469fda3279d04ba55d9bbe66
 - kind: project-relative
   target: codex
   value: .agents/skills/markdown-passage-link

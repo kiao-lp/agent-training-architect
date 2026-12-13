@@ -17,9 +17,9 @@ dependencies:
         - alias: hybridflow
           git: https://github.com/kiao-lp/skill-hybridflow.git
           ref: v1.6.0
-        - alias: kiao-adr
-          git: https://github.com/kiao-lp/skill-kiao-adr.git
-          ref: v1.0.1
+        - alias: code-adjacent-architecture
+          git: https://github.com/kiao-lp/skill-code-adjacent-architecture.git
+          ref: v2.0.0
         - alias: learning-module
           git: https://github.com/kiao-lp/skill-learning-module.git
           ref: v1.0.1
@@ -28,7 +28,7 @@ dependencies:
           ref: v1.0.1
         - alias: markdown-metadata
           git: https://github.com/kiao-lp/skill-markdown-metadata.git
-          ref: v1.0.1
+          ref: v1.0.2
         - alias: markdown-passage-link
           git: https://github.com/kiao-lp/skill-markdown-passage-link.git
           ref: v1.0.2
@@ -47,4 +47,4 @@ name: agent-training-architect
 targets:
     - codex
     - claude
-version: 1.8.3
+version: 1.9.0
